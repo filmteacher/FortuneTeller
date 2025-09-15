@@ -8,7 +8,6 @@ public class FortuneTellerViewer
     public static void main(String[] args) {
         JFrame fortuneTellerFrame = new FortuneTellerFrame();
         fortuneTellerFrame.setTitle("Ye Olde Fortune Teller");
-        fortuneTellerFrame.setSize(670, 850);
         fortuneTellerFrame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
         // Following the example that I have posted in Canvas,
@@ -17,7 +16,7 @@ public class FortuneTellerViewer
         // (The example is in the Canvas Course Documents folder that contains the Java GUI materials.)
         Dimension screenSize = Toolkit.getDefaultToolkit().getScreenSize();
         int frameWidth = (int) (screenSize.width * 0.75);
-        int frameHeight = (int) (screenSize.height * 0.75);
+        int frameHeight = 940;
         fortuneTellerFrame.setSize(frameWidth, frameHeight);
 
         int x = (screenSize.width - frameWidth) / 2;

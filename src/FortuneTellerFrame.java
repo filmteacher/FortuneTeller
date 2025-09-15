@@ -90,7 +90,7 @@ public class FortuneTellerFrame extends JFrame
         middlePnl.setBackground(Color.BLACK);
         middlePnl.setOpaque(true);
 
-        middleTA = new JTextArea(12, 50);
+        middleTA = new JTextArea(10, 50);
         middleTA.setFont(new Font("Tahoma", Font.PLAIN, 16));
         middleTA.setEditable(false);
         middleTA.setMargin(new Insets(10, 10, 10, 10));
